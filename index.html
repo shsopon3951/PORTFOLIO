@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SH Sopon | Personal Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #ffd700; /* Gold for aesthetic touch */
+            --bg-color: #0b0b0b;
+            --card-bg: #1a1a1a;
+            --text-color: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        /* Logo Style */
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            text-shadow: 2px 2px 10px rgba(255, 215, 0, 0.5);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: rgba(0,0,0,0.8);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&q=80&w=2070'); /* Bike background */
+            background-size: cover;
+            background-position: center;
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 250px;
+            border-radius: 15px;
+            object-fit: cover;
+            border: 3px solid var(--primary-color);
+            margin-bottom: 20px;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .hero h1 { font-size: 3rem; margin: 10px 0; }
+        .hero p { font-size: 1.2rem; color: #ccc; }
+
+        /* Content Sections */
+        section { padding: 60px 10%; }
+        h2 { border-left: 5px solid var(--primary-color); padding-left: 15px; margin-bottom: 30px; }
+
+        .edu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+            border: 1px solid #333;
+        }
+
+        .card:hover { transform: translateY(-5px); border-color: var(--primary-color); }
+
+        /* Interests Section */
+        .interests { display: flex; flex-wrap: wrap; gap: 15px; }
+        .interest-tag {
+            background: #222;
+            padding: 10px 20px;
+            border-radius: 30px;
+            border: 1px solid var(--primary-color);
+            font-size: 0.9rem;
+        }
+
+        /* Social Icons */
+        .social-links { margin-top: 30px; }
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+        .social-links a:hover { color: var(--primary-color); }
+
+        footer { text-align: center; padding: 40px; background: #000; font-size: 0.8rem; color: #666; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">SH <span style="color:white">SOPON</span></div>
+</nav>
+
+<div class="hero">
+    <img src="https://www.facebook.com/share/1BB1dwYnv9/" alt="SH Sopon" class="profile-img">
+    <h1>I am SH Sopon</h1>
+    <p>HSC '26 | Student of Mirpur Science College</p>
+    <p style="color: var(--primary-color); font-weight: bold;">Future Global Citizen & Bike Enthusiast</p>
+</div>
+
+<section id="about">
+    <h2>আমার সম্পর্কে</h2>
+    <p>আমি জীবনে সত্যিই ভালো কিছু করতে চাই।
+শুধু নিজের সফলতার জন্য নয়, আমার বাবা-মায়ের মুখে হাসি ফোটানোর জন্য।
+
+আমি বিদেশে উচ্চশিক্ষা গ্রহণ করতে চাই—
+নতুন জ্ঞান অর্জন করতে, নিজেকে আরও দক্ষ ও যোগ্য করে তুলতে।
+আমি চাই একদিন এমন একটি অবস্থানে পৌঁছাতে,
+যেখানে দাঁড়িয়ে গর্ব করে বলতে পারি—
+“তোমাদের স্বপ্ন আমি পূরণ করেছি।”
+
+আমার স্বপ্ন কোনো কল্পনা নয়,
+এটি আমার প্রতিদিনের পরিশ্রম, ধৈর্য আর বিশ্বাসের ফল।
+পথ কঠিন হতে পারে, কিন্তু আমি থামবো না।
+কারণ আমার পেছনে আছে বাবা-মায়ের দোয়া,
+আর সামনে আছে একটি উজ্জ্বল ভবিষ্যৎ।
+
+একদিন দেশের মাটিতে দাঁড়িয়ে
+আমি আমার পরিবার ও দেশের নাম উজ্জ্বল করবো—
+এটাই আমার প্রতিজ্ঞা, এটাই আমার স্বপ্ন। ✨</p>
+</section>
+
+<section id="education">
+    <h2>শিক্ষাগত যোগ্যতা (Education)</h2>
+    <div class="edu-grid">
+        <div class="card">
+            <h3>HSC (Current)</h3>
+            <p>Mirpur Science College</p>
+            <small>Batch: 2026</small>
+        </div>
+        <div class="card">
+            <h3>SSC (2024)</h3>
+            <p>Meher Hossain Residential Model School</p>
+        </div>
+        <div class="card">
+            <h3>JSC (2021)</h3>
+            <p>Boda Govt. Pilot Model School & College</p>
+        </div>
+        <div class="card">
+            <h3>PSC (2018)</h3>
+            <p>Boguladangi Boropara BRAC Shishu Niketon</p>
+        </div>
+    </div>
+</section>
+
+<section id="interests">
+    <h2>ভালোলাগা ও ভালোবাসা</h2>
+    <div class="interests">
+        <div class="interest-tag"><i class="fas fa-motorcycle"></i> Bike Lover</div>
+        <div class="interest-tag"><i class="fas fa-gamepad"></i> Free Fire Lover</div>
+        <div class="interest-tag"><i class="fas fa-plane"></i> Travelling</div>
+        <div class="interest-tag"><i class="fas fa-music"></i> Tanveer Evan Fan</div>
+        <div class="interest-tag"><i class="fas fa-futbol"></i> Brazil Supporter (Neymar)</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>যোগাযোগ করুন</h2>
+    <p>Phone/WhatsApp/IMO: <b>01782723951</b></p>
+    <div class="social-links">
+        <a href="https://www.facebook.com/shsopon.3951" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/sh_sopon/?__pwa=1" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/sh-sopon-b010b5394/" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Designed by SH Sopon | Stay real, Always keep your Smile.</p>
+</footer>
+
+</body>
+</html>
